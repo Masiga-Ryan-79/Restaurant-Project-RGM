@@ -1,0 +1,475 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="./styles.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/daisyui@5"
+      rel="stylesheet"
+      type="text/css"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>Premium SteakHouse</title>
+    <link rel="icon" href="./images/New Logo.jfif" type="image/jfif" />
+  </head>
+  <body>
+    <header
+      class="flex justify-center items-center z-9999 bg-[#0a0a0a] border-b border-[#e8d5a3] fixed w-full"
+    >
+      <ul
+        class="grid grid-cols-5 w-full items-center text-center text-[#e8d5a3]"
+      >
+        <li>
+          <h6><a href="#Premium Hero">Premium</a></h6>
+        </li>
+        <li>
+          <h6><a href="#Menu">Menu</a></h6>
+        </li>
+        <li>
+          <img
+            src="./images/New Logo.jfif"
+            alt="Restaurant Logo"
+            width="150px"
+            class="mx-auto"
+          />
+        </li>
+        <li>
+          <h6><a href="#Signatures">Premium's Signatures</a></h6>
+        </li>
+        <li>
+          <h6><a href="#footy">Explore</a></h6>
+        </li>
+      </ul>
+    </header>
+    <main class="text-center leading-10">
+      <section
+        class="relative min-h-screen flex flex-col justify-center items-center text-center leading-10 bg-cover bg-center bg-no-repeat"
+        style="background-image: url(./images/Steak\ background.jfif)"
+      >
+        <div class="absolute inset-0 bg-[#0a0a0a] opacity-60"></div>
+
+        <div class="relative z-10">
+          <p
+            id="Premium Hero"
+            class="text-[#d4af37] text-[0.65rem] font-[400] uppercase mt-20 mb-4 tracking-[0.3em]"
+          >
+            Est. 2026 · Entebbe, Uganda
+          </p>
+          <h1
+            class="text-[64px] tracking-[0.08em] font-[700] mb-4 text-[#f5f0e8]"
+          >
+            Premium SteakHouse
+          </h1>
+          <div class="w-[50px] h-[1px] bg-[#d4af37] mx-auto mb-6"></div>
+          <p class="uppercase text-[13px] tracking-[0.2em] text-[#e8d5a3] mb-6">
+            A modern BBQ kitchen featuring
+          </p>
+          <h2 class="text-[32px] tracking-[0.05em] mb-2 text-[#f5f0e8]">
+            Country Side
+          </h2>
+          <h2 class="text-[32px] tracking-[0.05em] mb-10 text-[#f5f0e8]">
+            BBQ Specialists
+          </h2>
+        </div>
+      </section>
+      <section class="mb-15 mt-15 text-center">
+        <p
+          class="text-[#d4af37] text-[0.65rem] uppercase tracking-[0.3em] mb-2"
+        >
+          Our Finest Cuts
+        </p>
+        <h2 class="uppercase tracking-[0.15em] mb-2">Michelin's Choice</h2>
+        <div class="w-[50px] h-[1px] bg-[#d4af37] mx-auto mb-10"></div>
+        <div class="flex justify-center gap-30 w-full">
+          <div class="flex flex-col items-center">
+            <img
+              src="./images/Angus Ribeye.jfif"
+              alt="Angus Ribeye"
+              class="w-24 h-24 rounded-full object-cover border-2 border-[#d4af37]"
+            />
+            <h3 class="mt-3 text-[17px]">Angus Ribeye</h3>
+            <p class="text-[#a08c5b] text-[11px] uppercase tracking-[0.2em]">
+              Prime #1
+            </p>
+          </div>
+
+          <div class="flex flex-col items-center">
+            <img
+              src="./images/Butter Tenderloin.jfif"
+              alt="Butter Tenderloin"
+              class="w-24 h-24 rounded-full object-cover border-2 border-[#d4af37]"
+            />
+            <h3 class="mt-3 text-[17px]">Butter Tenderloin</h3>
+            <p class="text-[#a08c5b] text-[11px] uppercase tracking-[0.2em]">
+              Prime #2
+            </p>
+          </div>
+
+          <div class="flex flex-col items-center">
+            <img
+              src="./images/Dutch Ribeye.jfif"
+              alt="Dutch Ribeye"
+              class="w-24 h-24 rounded-full object-cover border-2 border-[#d4af37]"
+            />
+            <h3 class="mt-3 text-[17px]">Dutch Ribeye</h3>
+            <p class="text-[#a08c5b] text-[11px] uppercase tracking-[0.2em]">
+              Prime #3
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section
+        id="Menu"
+        class="border-t-[1px] border-b-[1px] border-[#e8d5a3] bg-[#faf6ee]"
+      >
+        <h2 class="text-[32px] tracking-[0.12em] m-20 uppercase">Menu</h2>
+        <div class="flex w-full">
+          <div
+            class="flex flex-col items-center w-1/3 border border-[#e8d5a3] rounded-2xl p-6"
+          >
+            <h4>Appetizers</h4>
+            <div class="mt-6 flex flex-col items-center">
+              <img
+                src="./images/Bread sticks.jfif"
+                alt="Bread Sticks"
+                class="w-24 h-24 rounded-full object-cover"
+              />
+              <h5>Bread Sticks</h5>
+              <p>
+                Freshly baked and golden brown, our bread sticks are soft on the
+                inside with a satisfying crunch on the outside. Perfect for
+                sharing — if you're feeling generous.
+                <em><strong>$12</strong></em>
+              </p>
+            </div>
+            <div class="mt-6 flex flex-col items-center">
+              <img
+                src="./images/Cheese sticks.jfif"
+                alt="Cheese Sticks"
+                class="w-24 h-24 rounded-full object-cover"
+              />
+              <h5>Cheese Sticks</h5>
+              <p>
+                A crispy golden crust hiding a gloriously melted cheese pull
+                inside. Once you start, there's no stopping.
+                <em><strong>$15</strong></em>
+              </p>
+            </div>
+            <div class="mt-6 flex flex-col items-center">
+              <img
+                src="./images/Garlic Bread.jfif"
+                alt="Garlic Bread"
+                class="w-24 h-24 rounded-full object-cover"
+              />
+              <h5>Garlic Bread</h5>
+              <p>
+                Thick-cut bread loaded with rich garlic butter and toasted to
+                perfection. A classic that never gets old and always disappears
+                first.
+                <em><strong>$19</strong></em>
+              </p>
+            </div>
+            <div class="mt-6 flex flex-col items-center">
+              <img
+                src="./images/Shrimp Cocktail.jfif"
+                alt="Shrimp Cocktail"
+                class="w-24 h-24 rounded-full object-cover"
+              />
+              <h5>Shrimp Cocktail</h5>
+              <p>
+                Plump, chilled shrimp served with our signature tangy cocktail
+                sauce. Elegant, refreshing, and the perfect way to open your
+                meal.
+                <em><strong>$25</strong></em>
+              </p>
+            </div>
+          </div>
+          <div
+            class="flex flex-col items-center w-1/3 border border-[#e8d5a3] rounded-2xl p-6"
+          >
+            <h4>Main Dishes</h4>
+            <div class="mt-6 flex flex-col items-center">
+              <img
+                src="./images/Thick-cut Bacon.jfif"
+                alt="Thick-cut Bacon"
+                class="w-24 h-24 rounded-full object-cover"
+              />
+              <h5>Thick-cut Bacon</h5>
+              <p>
+                Slow-cured and thick-cut, our bacon is smoky, crispy, and packed
+                with bold flavour. The kind of bacon that ruins all other bacon
+                for you forever. <em><strong>$80</strong></em>
+              </p>
+            </div>
+            <div class="mt-6 flex flex-col items-center">
+              <img
+                src="./images/Tomahawk.jfif"
+                alt="Tomahawk steak"
+                class="w-24 h-24 rounded-full object-cover"
+              />
+              <h5>Tomahawk steak</h5>
+              <p>
+                A showstopper in every sense. This long-bone ribeye is seared to
+                perfection with a rich, buttery crust and a juicy, tender centre
+                that commands the room the moment it hits the table.
+                <em><strong>$110</strong></em>
+              </p>
+            </div>
+            <div class="mt-6 flex flex-col items-center">
+              <img
+                src="./images/Wagyu.jfif"
+                alt="Wagyu Steak"
+                class="w-24 h-24 rounded-full object-cover"
+              />
+              <h5>Wagyu Steak</h5>
+              <p>
+                The pinnacle of steak perfection. Incredibly marbled and
+                melt-in-your-mouth tender, our Wagyu is a once-in-a-meal
+                experience that redefines what beef can truly taste like.
+                <em><strong>$300</strong></em>
+              </p>
+            </div>
+            <div class="mt-6 flex flex-col items-center">
+              <img
+                src="./images/Smoked Brisket Combo.jfif"
+                alt="Smoked Brisket Combo"
+                class="w-24 h-24 rounded-full object-cover"
+              />
+              <h5>Smoked Brisket Combo</h5>
+              <p>
+                Low and slow smoked brisket, fall-apart tender with a deep smoky
+                bark. Served with creamy potato salad, fresh crisp onions, soft
+                white bread, and cool cucumber slices on the side. A full,
+                satisfying meal that feels like a countryside feast on a single
+                plate. <em><strong>$300</strong></em>
+              </p>
+            </div>
+          </div>
+          <div
+            class="flex flex-col items-center w-1/3 border border-[#e8d5a3] rounded-2xl p-6"
+          >
+            <h4>Drinks</h4>
+            <div class="mt-6 flex flex-col items-center">
+              <img
+                src="./images/Sodas.jfif"
+                alt="Sodas"
+                class="w-24 h-24 rounded-full object-cover"
+              />
+              <h5>Sodas</h5>
+              <p>
+                Coca Cola, Sprite, Fanta Orange, Ginger Ale, Sparkling Water,
+                Lemonade, Tonic Water, Cream Soda, Club Soda.
+                <em><strong>$8</strong></em>
+              </p>
+              <div class="mt-6 flex flex-col items-center">
+                <img
+                  src="./images/Red Wine.jfif"
+                  alt="Red Wine"
+                  class="w-24 h-24 rounded-full object-cover"
+                />
+                <h5>Red Wine</h5>
+                <p>
+                  Cabernet Sauvignon, Malbec, Merlot, Shiraz, Pinot Noir,
+                  Bordeaux Blend, Tempranillo, Zinfandel.
+                  <em><strong>$40</strong></em>
+                </p>
+                <div class="mt-6 flex flex-col items-center">
+                  <img
+                    src="./images/Beers.jfif"
+                    alt="Beers"
+                    class="w-24 h-24 rounded-full object-cover"
+                  />
+                  <h5>Beers</h5>
+                  <p>
+                    Guinness Stout, Corona Extra, Heineken, Stella Artois, Blue
+                    Moon, Budweiser, Peroni, Amstel, Carlsberg, Modelo Especial.
+                    <em><strong>$12</strong></em>
+                  </p>
+                </div>
+                <div class="mt-6 flex flex-col items-center">
+                  <img
+                    src="./images/Cocktails.jfif"
+                    alt="Cocktails"
+                    class="w-24 h-24 rounded-full object-cover"
+                  />
+                  <h5>Cocktails</h5>
+                  <p>
+                    Guinness Stout, Corona Extra, Heineken, Stella Artois, Blue
+                    Moon, Budweiser, Peroni, Amstel, Carlsberg, Modelo Especial.
+                    <em><strong>$30</strong></em>
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="w-full px-16 mt-10 mb-16">
+        <p
+          class="text-[#d4af37] text-[0.65rem] uppercase tracking-[0.3em] mb-2"
+        >
+          Chef's Selection
+        </p>
+        <h2
+          id="Signatures"
+          class="text-center text-[32px] tracking-[0.12em] uppercase mb-2"
+        >
+          Our Signature Dishes
+        </h2>
+        <div class="w-[50px] h-[1px] bg-[#d4af37] mx-auto mb-10"></div>
+
+        <div class="carousel carousel-center gap-6 w-full overflow-x-auto">
+          <div class="carousel-item flex flex-col items-center w-64">
+            <img
+              src="./images/Beef Wellington.jfif"
+              alt="Beef Wellington"
+              class="w-64 h-64 object-cover rounded-2xl border border-[#e8d5a3] shadow-lg"
+            />
+            <h3 class="mt-4 text-[17px] text-[#2c2416]">
+              Premium's Wellington
+            </h3>
+            <p class="text-[#d4af37] text-[13px] tracking-[0.1em] mt-1">$500</p>
+          </div>
+
+          <div class="carousel-item flex flex-col items-center w-64">
+            <img
+              src="./images/Steak au Poivre.jfif"
+              alt="Steak au Poivre"
+              class="w-64 h-64 object-cover rounded-2xl border border-[#e8d5a3] shadow-lg"
+            />
+            <h3 class="mt-4 text-[17px] text-[#2c2416]">
+              Premium's Steak au Poivre
+            </h3>
+            <p class="text-[#d4af37] text-[13px] tracking-[0.1em] mt-1">$950</p>
+          </div>
+
+          <div class="carousel-item flex flex-col items-center w-64">
+            <img
+              src="./images/Filet Mignon.jfif"
+              alt="Filet Mignon"
+              class="w-64 h-64 object-cover rounded-2xl border border-[#e8d5a3] shadow-lg"
+            />
+            <h3 class="mt-4 text-[17px] text-[#2c2416]">
+              Premium's Filet Mignon
+            </h3>
+            <p class="text-[#d4af37] text-[13px] tracking-[0.1em] mt-1">$650</p>
+          </div>
+
+          <div class="carousel-item flex flex-col items-center w-64">
+            <img
+              src="./images/Steak Diane.jfif"
+              alt="Steak Diane"
+              class="w-64 h-64 object-cover rounded-2xl border border-[#e8d5a3] shadow-lg"
+            />
+            <h3 class="mt-4 text-[17px] text-[#2c2416]">
+              Premium's Steak Diane
+            </h3>
+            <p class="text-[#d4af37] text-[13px] tracking-[0.1em] mt-1">$810</p>
+          </div>
+
+          <div class="carousel-item flex flex-col items-center w-64">
+            <img
+              src="./images/Smoked oxtail.jfif"
+              alt="Smoked Oxtail"
+              class="w-64 h-64 object-cover rounded-2xl border border-[#e8d5a3] shadow-lg"
+            />
+            <h3 class="mt-4 text-[17px] text-[#2c2416]">
+              Premium's Smoked Oxtail
+            </h3>
+            <p class="text-[#d4af37] text-[13px] tracking-[0.1em] mt-1">$750</p>
+          </div>
+
+          <div class="carousel-item flex flex-col items-center w-64">
+            <img
+              src="./images/Dino Ribs.jfif"
+              alt="Dino Ribs"
+              class="w-64 h-64 object-cover rounded-2xl border border-[#e8d5a3] shadow-lg"
+            />
+            <h3 class="mt-4 text-[17px] text-[#2c2416]">Premium's Dino Ribs</h3>
+            <p class="text-[#d4af37] text-[13px] tracking-[0.1em] mt-1">$230</p>
+          </div>
+
+          <div class="carousel-item flex flex-col items-center w-64">
+            <img
+              src="./images/Peppercorn steak.jfif"
+              alt="Peppercorn Steak"
+              class="w-64 h-64 object-cover rounded-2xl border border-[#e8d5a3] shadow-lg"
+            />
+            <h3 class="mt-4 text-[17px] text-[#2c2416]">
+              Premium's Peppercorn Steak
+            </h3>
+            <p class="text-[#d4af37] text-[13px] tracking-[0.1em] mt-1">$370</p>
+          </div>
+        </div>
+      </section>
+      <footer id="footy" class="bg-[#0a0a0a] text-gray-400 mt-20 px-16 py-12">
+        <div class="flex justify-between items-start">
+          <div class="flex flex-col gap-2">
+            <h3 class="text-[#d4af37] text-lg font-semibold mb-2">
+              Contact Info
+            </h3>
+            <p>79 Brikin Street, Entebbe, Uganda</p>
+            <p>+256742334089</p>
+          </div>
+
+          <div class="flex flex-col items-center gap-3">
+            <h3 class="text-[#d4af37] text-lg font-semibold">
+              Premium SteakHouse
+            </h3>
+            <div class="flex gap-4 text-xl">
+              <i
+                class="fa-brands fa-square-instagram hover:text-white cursor-pointer"
+              ></i>
+              <i
+                class="fa-brands fa-square-x-twitter hover:text-white cursor-pointer"
+              ></i>
+              <i
+                class="fa-brands fa-square-facebook hover:text-white cursor-pointer"
+              ></i>
+              <i
+                class="fa-brands fa-square-pinterest hover:text-white cursor-pointer"
+              ></i>
+            </div>
+            <p class="text-sm text-gray-500">
+              2026 © Premium SteakHouse. All Rights Reserved
+            </p>
+          </div>
+
+          <div class="flex flex-col gap-2">
+            <h3 class="text-[#d4af37] text-lg font-semibold mb-2">
+              We Are Open
+            </h3>
+            <p class="flex items-center gap-2">
+              <i class="fa-sharp fa-thin fa-clock"></i>
+              Through the Entire Week
+            </p>
+            <p class="text-gray-400">12:00pm — 11:30pm</p>
+          </div>
+        </div>
+      </footer>
+    </main>
+  </body>
+</html>
